@@ -1,0 +1,26 @@
+# Ambientes virtuais
+venv/
+env/
+ENV/
+
+# Arquivos do Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Dados CSV (opcional - remova se quiser subir o dataset)
+*.csv
+
+# Arquivos de cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
